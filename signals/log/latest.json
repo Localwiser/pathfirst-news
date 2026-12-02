@@ -1,26 +1,26 @@
 {
-  "date": "2026-11-02",
+  "date": "2026-12-03",
   "skipped": [
     {
       "industry": "biz_ops",
       "market": "JP",
       "competitor": "Misoca",
       "source": "changelog",
-      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgdGqAY4DvygskXZhvtUE\"}"
+      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdL93LnAZECG3aqvRkor\"}"
     },
     {
       "industry": "biz_ops",
       "market": "JP",
       "competitor": "Misoca",
       "source": "app_store",
-      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgdGqVGBEnNUQ1YxygmQp\"}"
+      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdL9P4SKzZCciApTbg3y\"}"
     },
     {
       "industry": "biz_ops",
       "market": "JP",
       "competitor": "board",
       "source": "changelog",
-      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgdGqpY3S1wnwHoTctdbK\"}"
+      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdL9iC8eHBUzRsuMX628\"}"
     },
     {
       "industry": "biz_ops",
@@ -34,7 +34,7 @@
       "market": "JP",
       "competitor": "ジョブカン見積/請求書",
       "source": "app_store",
-      "reason": "1–2 星评价只有 0 条，少于 3，不作结论"
+      "reason": "未取到数据：评价 feed 3 次都返回 0 条，不作结论"
     },
     {
       "industry": "biz_ops",
@@ -55,28 +55,28 @@
       "market": "JP",
       "competitor": "GENIEE",
       "source": "app_store",
-      "reason": "1–2 星评价只有 1 条，少于 3，不作结论"
+      "reason": "1–2 星评价只有 0 条，少于 3，不作结论"
     },
     {
       "industry": "local_life",
       "market": "JP",
       "competitor": "Airレジ",
       "source": "changelog",
-      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgdGrfLgUsS3zZww155zV\"}"
+      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdLBB3gNDqYU8W3wQ3sB\"}"
     },
     {
       "industry": "local_life",
       "market": "JP",
       "competitor": "Airレジ",
       "source": "app_store",
-      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgdGt5N5Q1vfEVMtgZTzy\"}"
+      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdLBM7fjRnHYCd3PJFWE\"}"
     },
     {
       "industry": "local_life",
       "market": "JP",
       "competitor": "Airシフト",
       "source": "changelog",
-      "reason": "读到 16 条，2025-11-02 之后一条都没有"
+      "reason": "读到 16 条，2025-12-03 之后一条都没有"
     },
     {
       "industry": "local_life",
@@ -97,7 +97,7 @@
       "market": "JP",
       "competitor": "スマレジ",
       "source": "app_store",
-      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgdGu7Lfq1Bn5KYW4kPfC\"}"
+      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdLCMndSSvyTnA6wZi6H\"}"
     },
     {
       "industry": "local_life",
@@ -118,14 +118,14 @@
       "market": "DE",
       "competitor": "Ordio",
       "source": "changelog",
-      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgdGum5YtQWHpBEo9AfU8\"}"
+      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdLD2Q5aLwz2ehDoSA96\"}"
     },
     {
       "industry": "local_life",
       "market": "DE",
       "competitor": "Ordio",
       "source": "app_store",
-      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgdGuveWriDWbLGkVKswo\"}"
+      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdLDCGuuUAGkTFidRYWb\"}"
     },
     {
       "industry": "local_life",
@@ -139,7 +139,7 @@
       "market": "DE",
       "competitor": "gastromatic",
       "source": "app_store",
-      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgdGvcqjNQBLaVbW16cra\"}"
+      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdLDufJtsY7pXnsgZ8fh\"}"
     },
     {
       "industry": "local_life",
@@ -195,7 +195,7 @@
       "market": "DE",
       "competitor": "Planday",
       "source": "app_store",
-      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CgdGxdK4vrvg4tjexLLzA\"}"
+      "reason": "fetch failed: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdLFpP7V75oQ1EEM2h7W\"}"
     }
   ]
 }
