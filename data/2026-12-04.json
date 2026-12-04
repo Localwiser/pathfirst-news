@@ -1,49 +1,469 @@
 {
   "_meta": {
     "date": "2026-12-04",
-    "fetched_at": "2026-12-03T21:19:31.819Z",
+    "fetched_at": "2026-12-04T10:54:31.433Z",
     "spec": "Pathfirst workspace.json shell.new_modules.news.crawl_v1",
     "default_take": 10,
     "sources": [
       {
         "id": "hn",
         "ok": true,
-        "count": 20,
-        "ms": 641
+        "count": 21,
+        "ms": 329
       },
       {
         "id": "github_blog",
         "ok": true,
         "count": 10,
-        "ms": 157
+        "ms": 244
       },
       {
         "id": "hf_blog",
         "ok": true,
         "count": 10,
-        "ms": 96
+        "ms": 180
       },
       {
         "id": "apple_dev",
         "ok": true,
         "count": 10,
-        "ms": 681
+        "ms": 1019
       },
       {
         "id": "techcrunch",
         "ok": true,
         "count": 20,
-        "ms": 109
+        "ms": 58
       },
       {
         "id": "a16z",
         "ok": true,
         "count": 10,
-        "ms": 147
+        "ms": 328
       }
     ]
   },
   "items": [
+    {
+      "id": "techcrunch-9f49eb815d",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest,…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "published": "2026-12-04T08:50:43.000Z",
+      "published_at": "2026-12-04T08:50:43.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-31294d3d13",
+      "title": "Intellectual Debt After Generative AI",
+      "summary": "Intellectual Debt After Generative AI",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "published": "2026-12-04T07:24:44.000Z",
+      "published_at": "2026-12-04T07:24:44.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-abb531f43e",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "summary": "Keeping HTTPS Connections Safe in Chrome",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "published": "2026-12-04T05:16:56.000Z",
+      "published_at": "2026-12-04T05:16:56.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-0f95fa92ee",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "summary": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "published": "2026-12-04T04:14:12.000Z",
+      "published_at": "2026-12-04T04:14:12.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-d7c31a9336",
+      "title": "Qwen4-35B-A3B",
+      "summary": "Qwen4-35B-A3B",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "published": "2026-12-04T02:12:12.000Z",
+      "published_at": "2026-12-04T02:12:12.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-6adc200fb4",
+      "title": "I quit big tech to build with AI",
+      "summary": "I quit big tech to build with AI",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "published": "2026-12-04T00:55:48.000Z",
+      "published_at": "2026-12-04T00:55:48.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-b75540e1cc",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised ab…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "published": "2026-12-04T00:38:56.000Z",
+      "published_at": "2026-12-04T00:38:56.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-98d7e4733e",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pr…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "published": "2026-12-04T00:35:52.000Z",
+      "published_at": "2026-12-04T00:35:52.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-043c60839e",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "published": "2026-12-04T00:14:12.000Z",
+      "published_at": "2026-12-04T00:14:12.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hf_blog-dbb2285f26",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "source": {
+        "id": "hf_blog",
+        "name": "Hugging Face Blog"
+      },
+      "url": "https://huggingface.co/blog/qwen4",
+      "published": "2026-12-04T00:00:00.000Z",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-29f934f37c",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "summary": "This latest raise comes just six months after its last mega raise and represent…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "published": "2026-12-03T23:49:46.000Z",
+      "published_at": "2026-12-03T23:49:46.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-1911f7b9c9",
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "summary": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "published": "2026-12-03T23:09:47.000Z",
+      "published_at": "2026-12-03T23:09:47.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-37a7d48c89",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "published": "2026-12-03T22:46:02.000Z",
+      "published_at": "2026-12-03T22:46:02.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-5b9ed455b4",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "published": "2026-12-03T22:22:38.000Z",
+      "published_at": "2026-12-03T22:22:38.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-1c013a031d",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "summary": "One bank removed the offending data-collecting code after researchers found tha…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "published": "2026-12-03T22:10:01.000Z",
+      "published_at": "2026-12-03T22:10:01.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-d5015174cd",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Ro…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "published": "2026-12-03T21:58:21.000Z",
+      "published_at": "2026-12-03T21:58:21.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-b849610264",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "published": "2026-12-03T21:43:28.000Z",
+      "published_at": "2026-12-03T21:43:28.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-ffda7fc2e8",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "summary": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "published": "2026-12-03T21:41:18.000Z",
+      "published_at": "2026-12-03T21:41:18.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-68bf163bba",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "published": "2026-12-03T20:30:54.000Z",
+      "published_at": "2026-12-03T20:30:54.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-236ba29720",
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "summary": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "published": "2026-12-03T20:15:19.000Z",
+      "published_at": "2026-12-03T20:15:19.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
     {
       "id": "techcrunch-705fe42cba",
       "title": "The most important indicator in AI hasn’t turned red yet",
@@ -163,6 +583,27 @@
       "section": "ai_tech",
       "sections": [
         "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-60c4674200",
+      "title": "Flux 3.1 Image",
+      "summary": "Flux 3.1 Image",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "published": "2026-12-03T18:30:20.000Z",
+      "published_at": "2026-12-03T18:30:20.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
       ],
       "lang": "en",
       "industry_group": "",
@@ -475,6 +916,27 @@
       "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
       "published": "2026-12-03T15:44:54.000Z",
       "published_at": "2026-12-03T15:44:54.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-c1c8b7e0b2",
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "summary": "Fingerprinting Chess Players by Their Move Timings",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "published": "2026-12-03T15:40:53.000Z",
+      "published_at": "2026-12-03T15:40:53.000Z",
       "section": "product_case",
       "sections": [
         "product_case"
@@ -916,6 +1378,27 @@
       "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
       "published": "2026-12-02T21:15:08.000Z",
       "published_at": "2026-12-02T21:15:08.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-c839a3ec51",
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "summary": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "published": "2026-12-02T21:04:24.000Z",
+      "published_at": "2026-12-02T21:04:24.000Z",
       "section": "product_case",
       "sections": [
         "product_case"
