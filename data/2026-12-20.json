@@ -1,0 +1,1581 @@
+{
+  "_meta": {
+    "date": "2026-12-20",
+    "fetched_at": "2026-12-20T00:27:12.166Z",
+    "spec": "Pathfirst workspace.json shell.new_modules.news.crawl_v1",
+    "default_take": 10,
+    "sources": [
+      {
+        "id": "hn",
+        "ok": true,
+        "count": 13,
+        "ms": 285
+      },
+      {
+        "id": "github_blog",
+        "ok": true,
+        "count": 10,
+        "ms": 99
+      },
+      {
+        "id": "hf_blog",
+        "ok": true,
+        "count": 10,
+        "ms": 111
+      },
+      {
+        "id": "apple_dev",
+        "ok": true,
+        "count": 10,
+        "ms": 530
+      },
+      {
+        "id": "techcrunch",
+        "ok": true,
+        "count": 20,
+        "ms": 47
+      },
+      {
+        "id": "a16z",
+        "ok": true,
+        "count": 10,
+        "ms": 93
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "hn-7bbd39d1de",
+      "title": "Don't Pay Claude API Rates",
+      "summary": "Don't Pay Claude API Rates",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "published": "2026-12-19T22:47:07.000Z",
+      "published_at": "2026-12-19T22:47:07.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-767d82bff9",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "summary": "NYC passed a separate ban on December 12.",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "published": "2026-12-19T21:26:42.000Z",
+      "published_at": "2026-12-19T21:26:42.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-db38421563",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “ha…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "2026-12-19T20:43:28.000Z",
+      "published_at": "2026-12-19T20:43:28.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-a0810aa18a",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "2026-12-19T20:05:57.000Z",
+      "published_at": "2026-12-19T20:05:57.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-08b75f4398",
+      "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "summary": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+      "published": "2026-12-19T18:23:30.000Z",
+      "published_at": "2026-12-19T18:23:30.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-adb113c1a6",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, b…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "published": "2026-12-19T18:00:00.000Z",
+      "published_at": "2026-12-19T18:00:00.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-2c39a11c4d",
+      "title": "Brilliant computer chip Diné weaving",
+      "summary": "Brilliant computer chip Diné weaving",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "published": "2026-12-19T17:58:06.000Z",
+      "published_at": "2026-12-19T17:58:06.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-5626c1881d",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or road…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "published": "2026-12-19T17:23:18.000Z",
+      "published_at": "2026-12-19T17:23:18.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-d608a5b048",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "summary": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://github.com/the-shop/mitnc",
+      "published": "2026-12-19T16:14:51.000Z",
+      "published_at": "2026-12-19T16:14:51.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-16f0ef0ed4",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "summary": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "published": "2026-12-19T15:58:33.000Z",
+      "published_at": "2026-12-19T15:58:33.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-73562f1d93",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "summary": "1Password to stop using Linux devices after fake job interview led to breach",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "published": "2026-12-19T15:15:45.000Z",
+      "published_at": "2026-12-19T15:15:45.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-5d22090922",
+      "title": "What code looks like when you're blind",
+      "summary": "What code looks like when you're blind",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "published": "2026-12-19T14:10:05.000Z",
+      "published_at": "2026-12-19T14:10:05.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-c8674f293d",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "published": "2026-12-19T14:06:24.000Z",
+      "published_at": "2026-12-19T14:06:24.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-6ef56e4d17",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "summary": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "published": "2026-12-19T03:48:35.000Z",
+      "published_at": "2026-12-19T03:48:35.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-5a93a4e957",
+      "title": "Cybersecurity leaders are not alright",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and fr…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "published": "2026-12-19T02:45:00.000Z",
+      "published_at": "2026-12-19T02:45:00.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-c62425750a",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "summary": "The dire wolf story is coming apart.",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "published": "2026-12-19T01:10:18.000Z",
+      "published_at": "2026-12-19T01:10:18.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-5d21ce2fab",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things tha…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "2026-12-18T23:43:27.000Z",
+      "published_at": "2026-12-18T23:43:27.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-1137c720f7",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a m…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "published": "2026-12-18T22:30:13.000Z",
+      "published_at": "2026-12-18T22:30:13.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-7df8069ab8",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published": "2026-12-18T22:19:44.000Z",
+      "published_at": "2026-12-18T22:19:44.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-3b71120326",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI com…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published": "2026-12-18T20:48:26.000Z",
+      "published_at": "2026-12-18T20:48:26.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "apple_dev-bab685d903",
+      "title": "Dive into agentic coding",
+      "summary": "Explore what it takes to work effectively with agents.",
+      "source": {
+        "id": "apple_dev",
+        "name": "Apple Developer News"
+      },
+      "url": "https://developer.apple.com/news/?id=35iax50x",
+      "published": "2026-12-18T20:00:07.000Z",
+      "published_at": "2026-12-18T20:00:07.000Z",
+      "section": "flash",
+      "sections": [
+        "flash"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-53537fa6c0",
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "published": "2026-12-18T19:29:10.000Z",
+      "published_at": "2026-12-18T19:29:10.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-abcc08cba2",
+      "title": "City Wikis could make the internet kinda fun again",
+      "summary": "City Wikis could make the internet kinda fun again",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "published": "2026-12-18T18:47:10.000Z",
+      "published_at": "2026-12-18T18:47:10.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-ac4981a84c",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "summary": "The outage, now in its second day, has disrupted access to patient records, ele…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "published": "2026-12-18T17:04:15.000Z",
+      "published_at": "2026-12-18T17:04:15.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "github_blog-73873f474f",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL quer…",
+      "source": {
+        "id": "github_blog",
+        "name": "GitHub Blog"
+      },
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "published": "2026-12-18T16:00:00.000Z",
+      "published_at": "2026-12-18T16:00:00.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-d714817ae2",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-18T16:00:00.000Z",
+      "published_at": "2026-12-18T16:00:00.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "a16z-606924890d",
+      "title": "Charts of the Break: Fresh Data On Paid Consumer AI",
+      "summary": "Forecasting The Future Is Hard; DoorDash Says The SF Office Lunch Is So Back; H…",
+      "source": {
+        "id": "a16z",
+        "name": "a16z"
+      },
+      "url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+      "published": "2026-12-18T15:20:27.000Z",
+      "published_at": "2026-12-18T15:20:27.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-5136b10d43",
+      "title": "Lisperati 1000 DIY handheld computer (2021)",
+      "summary": "Lisperati 1000 DIY handheld computer (2021)",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://github.com/drcode/lisperati-1000-diy",
+      "published": "2026-12-18T15:05:23.000Z",
+      "published_at": "2026-12-18T15:05:23.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-b699aefa92",
+      "title": "Notes from atop the A.I. summit",
+      "summary": "Notes from atop the A.I. summit",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "published": "2026-12-18T13:52:39.000Z",
+      "published_at": "2026-12-18T13:52:39.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hf_blog-e86c773126",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "source": {
+        "id": "hf_blog",
+        "name": "Hugging Face Blog"
+      },
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "published": "2026-12-18T05:00:13.000Z",
+      "published_at": "2026-12-18T05:00:13.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-34127d6aef",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win —…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published": "2026-12-18T01:32:25.000Z",
+      "published_at": "2026-12-18T01:32:25.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-c58dc2e61b",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech start…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "published": "2026-12-18T01:02:00.000Z",
+      "published_at": "2026-12-18T01:02:00.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hf_blog-2bce7c1a02",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic…",
+      "source": {
+        "id": "hf_blog",
+        "name": "Hugging Face Blog"
+      },
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published": "2026-12-18T00:00:00.000Z",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "github_blog-91706a6749",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fus…",
+      "source": {
+        "id": "github_blog",
+        "name": "GitHub Blog"
+      },
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "published": "2026-12-17T23:34:10.000Z",
+      "published_at": "2026-12-17T23:34:10.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-5c6ac54c74",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a r…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "published": "2026-12-17T22:55:45.000Z",
+      "published_at": "2026-12-17T22:55:45.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-65e6816bf0",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every da…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "published": "2026-12-17T22:16:36.000Z",
+      "published_at": "2026-12-17T22:16:36.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-9ea3aa4ecf",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manuf…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+      "published": "2026-12-17T21:03:48.000Z",
+      "published_at": "2026-12-17T21:03:48.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "techcrunch-309c84e12d",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an…",
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "published": "2026-12-17T20:58:38.000Z",
+      "published_at": "2026-12-17T20:58:38.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hf_blog-826ff95d40",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": {
+        "id": "hf_blog",
+        "name": "Hugging Face Blog"
+      },
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published": "2026-12-17T19:24:18.000Z",
+      "published_at": "2026-12-17T19:24:18.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hf_blog-f4110be563",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source": {
+        "id": "hf_blog",
+        "name": "Hugging Face Blog"
+      },
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published": "2026-12-17T17:52:43.000Z",
+      "published_at": "2026-12-17T17:52:43.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "a16z-1cc315f71b",
+      "title": "Stripe & the APIs of the Future",
+      "summary": "What people still misunderstand about Stripe",
+      "source": {
+        "id": "a16z",
+        "name": "a16z"
+      },
+      "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+      "published": "2026-12-17T15:02:24.000Z",
+      "published_at": "2026-12-17T15:02:24.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hf_blog-2521eacaea",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "source": {
+        "id": "hf_blog",
+        "name": "Hugging Face Blog"
+      },
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "published": "2026-12-17T00:00:00.000Z",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hf_blog-824bc94222",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "summary": "SmolSwarm: learning to collaborate through self-distillation",
+      "source": {
+        "id": "hf_blog",
+        "name": "Hugging Face Blog"
+      },
+      "url": "https://huggingface.co/blog/smolswarm",
+      "published": "2026-12-17T00:00:00.000Z",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "github_blog-43c0f01b1d",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every…",
+      "source": {
+        "id": "github_blog",
+        "name": "GitHub Blog"
+      },
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "published": "2026-12-16T17:31:44.000Z",
+      "published_at": "2026-12-16T17:31:44.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "a16z-82fe43c2c4",
+      "title": "Big Ideas 2027: Part 2",
+      "summary": "The biggest problems builders will tackle in 2027, according to our partners",
+      "source": {
+        "id": "a16z",
+        "name": "a16z"
+      },
+      "url": "https://www.a16z.news/p/big-ideas-2027-part-2",
+      "published": "2026-12-16T17:02:04.000Z",
+      "published_at": "2026-12-16T17:02:04.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "a16z-131d5f1993",
+      "title": "Big Ideas 2027: Part 1",
+      "summary": "The biggest problems builders will tackle in 2027, according to our partners",
+      "source": {
+        "id": "a16z",
+        "name": "a16z"
+      },
+      "url": "https://www.a16z.news/p/big-ideas-2027-part-1",
+      "published": "2026-12-16T15:01:27.000Z",
+      "published_at": "2026-12-16T15:01:27.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hf_blog-19e31c1d63",
+      "title": "Hugging Face Memo Series",
+      "summary": "Hugging Face Memo Series",
+      "source": {
+        "id": "hf_blog",
+        "name": "Hugging Face Blog"
+      },
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "published": "2026-12-16T12:20:44.000Z",
+      "published_at": "2026-12-16T12:20:44.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hn-f6137a23cd",
+      "title": "ADHD Simulator",
+      "summary": "ADHD Simulator",
+      "source": {
+        "id": "hn",
+        "name": "Hacker News"
+      },
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "published": "2026-12-16T11:46:09.000Z",
+      "published_at": "2026-12-16T11:46:09.000Z",
+      "section": "product_case",
+      "sections": [
+        "product_case"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hf_blog-f258e33b5e",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "source": {
+        "id": "hf_blog",
+        "name": "Hugging Face Blog"
+      },
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "published": "2026-12-16T00:00:00.000Z",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "apple_dev-58587c71e3",
+      "title": "Get ready with the latest beta releases",
+      "summary": "The beta versions of iOS 27.4, iPadOS 27.4, macOS 27.4, tvOS 27.4, visionOS 27.…",
+      "source": {
+        "id": "apple_dev",
+        "name": "Apple Developer News"
+      },
+      "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+      "published": "2026-12-15T18:00:13.000Z",
+      "published_at": "2026-12-15T18:00:13.000Z",
+      "section": "flash",
+      "sections": [
+        "flash"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "a16z-23b681a832",
+      "title": "Investing in Manifest",
+      "summary": "a16z co-leads Manifest’s seed round",
+      "source": {
+        "id": "a16z",
+        "name": "a16z"
+      },
+      "url": "https://www.a16z.news/p/investing-in-manifest",
+      "published": "2026-12-15T17:50:28.000Z",
+      "published_at": "2026-12-15T17:50:28.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "github_blog-66e7b70f03",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an esti…",
+      "source": {
+        "id": "github_blog",
+        "name": "GitHub Blog"
+      },
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "published": "2026-12-15T16:00:00.000Z",
+      "published_at": "2026-12-15T16:00:00.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hf_blog-ba2aeecae3",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulat…",
+      "source": {
+        "id": "hf_blog",
+        "name": "Hugging Face Blog"
+      },
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published": "2026-12-15T15:47:52.000Z",
+      "published_at": "2026-12-15T15:47:52.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "hf_blog-7b1a45eb0a",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "source": {
+        "id": "hf_blog",
+        "name": "Hugging Face Blog"
+      },
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "published": "2026-12-15T15:13:08.000Z",
+      "published_at": "2026-12-15T15:13:08.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "apple_dev-a5a959135c",
+      "title": "Scale your subscriptions with Group Purchases",
+      "summary": "Bring your app’s subscription to more people with groups. Starting today, subsc…",
+      "source": {
+        "id": "apple_dev",
+        "name": "Apple Developer News"
+      },
+      "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+      "published": "2026-12-14T17:00:52.000Z",
+      "published_at": "2026-12-14T17:00:52.000Z",
+      "section": "flash",
+      "sections": [
+        "flash"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "apple_dev-31cf78071e",
+      "title": "Migrate your current users to a new app with App Replacement",
+      "summary": "Starting with iOS 27.2 and iPadOS 27.2, App Replacement lets you move your exis…",
+      "source": {
+        "id": "apple_dev",
+        "name": "Apple Developer News"
+      },
+      "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+      "published": "2026-12-14T17:00:24.000Z",
+      "published_at": "2026-12-14T17:00:24.000Z",
+      "section": "flash",
+      "sections": [
+        "flash"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "a16z-e9fbb76f8b",
+      "title": "Charts of the Week: Agents Pay In Cache",
+      "summary": "SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring wi…",
+      "source": {
+        "id": "a16z",
+        "name": "a16z"
+      },
+      "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+      "published": "2026-12-11T15:08:04.000Z",
+      "published_at": "2026-12-11T15:08:04.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "github_blog-8c1be17c4b",
+      "title": "Update on the May 2026 GitHub security incident",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the…",
+      "source": {
+        "id": "github_blog",
+        "name": "GitHub Blog"
+      },
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "published": "2026-12-10T22:01:44.000Z",
+      "published_at": "2026-12-10T22:01:44.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "a16z-5c916b1aac",
+      "title": "Uncovering Hidden Giants in the Industrial Stack",
+      "summary": "AI for Continuous Manufacturing",
+      "source": {
+        "id": "a16z",
+        "name": "a16z"
+      },
+      "url": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+      "published": "2026-12-10T15:33:06.000Z",
+      "published_at": "2026-12-10T15:33:06.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "a16z-8fad775a17",
+      "title": "Daisy Wolf",
+      "summary": "Daisy Wolf promoted to a16z General Partner",
+      "source": {
+        "id": "a16z",
+        "name": "a16z"
+      },
+      "url": "https://www.a16z.news/p/daisy-wolf",
+      "published": "2026-12-10T15:02:11.000Z",
+      "published_at": "2026-12-10T15:02:11.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "a16z-63f92721fe",
+      "title": "Investing in Tacit Labs",
+      "summary": "This newsletter is provided for informational purposes only, and should not be…",
+      "source": {
+        "id": "a16z",
+        "name": "a16z"
+      },
+      "url": "https://www.a16z.news/p/investing-in-tacit-labs",
+      "published": "2026-12-10T14:02:35.000Z",
+      "published_at": "2026-12-10T14:02:35.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "github_blog-474adca662",
+      "title": "GitHub availability report: November 2026",
+      "summary": "In November, we experienced five incidents that resulted in degraded performanc…",
+      "source": {
+        "id": "github_blog",
+        "name": "GitHub Blog"
+      },
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "published": "2026-12-10T01:36:41.000Z",
+      "published_at": "2026-12-10T01:36:41.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "a16z-f9903c54c2",
+      "title": "A Historic Victory for American Reindustrialization",
+      "summary": "What a New Law Means for America’s Builders",
+      "source": {
+        "id": "a16z",
+        "name": "a16z"
+      },
+      "url": "https://www.a16z.news/p/a-historic-victory-for-american-reindustrializat",
+      "published": "2026-12-09T21:46:42.000Z",
+      "published_at": "2026-12-09T21:46:42.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "github_blog-44846521f1",
+      "title": "Creative coding from algoraves to quantum computing",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what…",
+      "source": {
+        "id": "github_blog",
+        "name": "GitHub Blog"
+      },
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "published": "2026-12-09T18:29:37.000Z",
+      "published_at": "2026-12-09T18:29:37.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "github_blog-e97d267086",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty e…",
+      "source": {
+        "id": "github_blog",
+        "name": "GitHub Blog"
+      },
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "published": "2026-12-09T17:01:50.000Z",
+      "published_at": "2026-12-09T17:01:50.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "github_blog-76cc919787",
+      "title": "Secure your repository in two minutes with gh secure",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security s…",
+      "source": {
+        "id": "github_blog",
+        "name": "GitHub Blog"
+      },
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "published": "2026-12-08T20:06:26.000Z",
+      "published_at": "2026-12-08T20:06:26.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "apple_dev-28ef97eb43",
+      "title": "Hello Developer: December 2026",
+      "summary": "In this edition: Watch a new agentic coding video series, meet this year's App…",
+      "source": {
+        "id": "apple_dev",
+        "name": "Apple Developer News"
+      },
+      "url": "https://developer.apple.com/news/?id=z7a901rb",
+      "published": "2026-12-08T17:00:55.000Z",
+      "published_at": "2026-12-08T17:00:55.000Z",
+      "section": "flash",
+      "sections": [
+        "flash"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "github_blog-2f9ccdae5d",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every tur…",
+      "source": {
+        "id": "github_blog",
+        "name": "GitHub Blog"
+      },
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "published": "2026-12-07T16:54:29.000Z",
+      "published_at": "2026-12-07T16:54:29.000Z",
+      "section": "ai_tech",
+      "sections": [
+        "ai_tech"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "apple_dev-275df1d088",
+      "title": "App Store Award winners announced",
+      "summary": "Join us in celebrating the outstanding work of these developers from around the…",
+      "source": {
+        "id": "apple_dev",
+        "name": "Apple Developer News"
+      },
+      "url": "https://developer.apple.com/news/?id=asa-winners-2026",
+      "published": "2026-12-03T14:00:05.000Z",
+      "published_at": "2026-12-03T14:00:05.000Z",
+      "section": "flash",
+      "sections": [
+        "flash"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "apple_dev-a6eb5b018a",
+      "title": "Tax and price updates for apps, In-App Purchases, and subscriptions",
+      "summary": "The App Store is designed to make it easy to sell your digital goods and servic…",
+      "source": {
+        "id": "apple_dev",
+        "name": "Apple Developer News"
+      },
+      "url": "https://developer.apple.com/news/?id=4o5ie73a",
+      "published": "2026-11-18T00:00:25.000Z",
+      "published_at": "2026-11-18T00:00:25.000Z",
+      "section": "flash",
+      "sections": [
+        "flash"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "apple_dev-c003c4960e",
+      "title": "Updates to Device Control and Data Access, and Full Disk Access in macOS",
+      "summary": "In macOS 27.3 beta 2 today, we’re introducing increased transparency and more g…",
+      "source": {
+        "id": "apple_dev",
+        "name": "Apple Developer News"
+      },
+      "url": "https://developer.apple.com/news/?id=oqng0zjk",
+      "published": "2026-11-16T16:00:11.000Z",
+      "published_at": "2026-11-16T16:00:11.000Z",
+      "section": "flash",
+      "sections": [
+        "flash"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "apple_dev-c58295b68c",
+      "title": "Announcing the Swift Student Challenge 2027",
+      "summary": "We’re thrilled to announce the Swift Student Challenge 2027. The Challenge prov…",
+      "source": {
+        "id": "apple_dev",
+        "name": "Apple Developer News"
+      },
+      "url": "https://developer.apple.com/news/?id=jkykd58d",
+      "published": "2026-11-10T17:00:12.000Z",
+      "published_at": "2026-11-10T17:00:12.000Z",
+      "section": "flash",
+      "sections": [
+        "flash"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    },
+    {
+      "id": "apple_dev-248aeebb0c",
+      "title": "Hello Developer: November 2026",
+      "summary": "In this packed edition: Europe’s first Apple Developer Center, Touch on Mac, ne…",
+      "source": {
+        "id": "apple_dev",
+        "name": "Apple Developer News"
+      },
+      "url": "https://developer.apple.com/news/?id=ow0j45ny",
+      "published": "2026-11-10T16:00:59.000Z",
+      "published_at": "2026-11-10T16:00:59.000Z",
+      "section": "flash",
+      "sections": [
+        "flash"
+      ],
+      "lang": "en",
+      "industry_group": "",
+      "markets": [],
+      "is_opportunity": false,
+      "ai_summary": false
+    }
+  ]
+}
